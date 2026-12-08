@@ -2,6 +2,10 @@
     margin: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     min-height: 100vh;
 }
@@ -11,21 +15,29 @@ a {
     text-decoration: none;
 }
 
+@font-face {
+    font-family: "Lemon Tuesday";
+    src: url("../fonts/Lemon Tuesday/Lemon Tuesday.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+
 .hero {
-    background-image: url("../img/main/hero.png");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/main/hero.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 100vh;
+    min-height: 50vh;
+    padding-bottom: 110px !important;
 }
 
 header {
-    position: absolute;
+    position: fixed;
     background-color: rgba(0, 0, 0, 0.25);
-    z-index: 10;
+    z-index: 1000;
     top: 0;
     left: 0;
-    width: 100%;    
+    width: 100%;
 }
 
 header a {
@@ -38,4 +50,39 @@ header a {
 
 .purple-text {
     color: #8C1943;
+}
+
+.hero-content {
+    padding-top: 10rem;
+}
+
+.hero-title {
+    font-family: "Lemon Tuesday", cursive;
+    font-size: 90px;
+}
+
+.scroll-triangle {
+    width: 0;
+    height: 0;
+    border-left: 55px solid transparent;
+    border-right: 55px solid transparent;
+    border-bottom: 55px solid #ffffff;
+    z-index: 10;
+}
+
+.scroll-triangle::after {
+    content: "";
+    position: absolute;
+    top: 32px;
+    left: -6px;
+    width: 12px;
+    height: 12px;
+    border-right: 2px solid #333333;
+    border-bottom: 2px solid #333333;
+    transform: rotate(45deg);
+    transition: transform 0.3s ease;
+}
+
+.scroll-triangle:hover::after {
+    transform: rotate(45deg) translate(3px, 3px);
 }
