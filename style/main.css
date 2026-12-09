@@ -28,7 +28,6 @@ a {
     background-position: center;
     background-repeat: no-repeat;
     min-height: 50vh;
-    padding-bottom: 110px !important;
 }
 
 header {
@@ -52,6 +51,10 @@ header a {
     color: #8C1943;
 }
 
+.purple-text-font {
+    font-family: "Lemon Tuesday", cursive;
+}
+
 .hero-content {
     padding-top: 10rem;
 }
@@ -64,25 +67,147 @@ header a {
 .scroll-triangle {
     width: 0;
     height: 0;
-    border-left: 55px solid transparent;
-    border-right: 55px solid transparent;
-    border-bottom: 55px solid #ffffff;
+    border-left: 41.66px solid transparent;
+    border-right: 41.66px solid transparent;
+    border-bottom: 67px solid #ffffff;
     z-index: 10;
 }
 
 .scroll-triangle::after {
     content: "";
     position: absolute;
-    top: 32px;
+    
+    top: 43px;
     left: -6px;
+    
     width: 12px;
     height: 12px;
+    
     border-right: 2px solid #333333;
     border-bottom: 2px solid #333333;
+    
     transform: rotate(45deg);
     transition: transform 0.3s ease;
 }
 
 .scroll-triangle:hover::after {
     transform: rotate(45deg) translate(3px, 3px);
+}
+
+.img-container {
+    position: relative;
+    width: 90%;
+    max-width: 430px;
+    aspect-ratio: 10 / 11;
+    margin-inline: auto;
+}
+
+.img-container img {
+    position: absolute;
+    display: block;
+    object-fit: cover;
+}
+
+.preview-main {
+    width: 76%;
+    height: 84%;
+    left: 0;
+    bottom: 0;
+}
+
+.preview-secondary {
+    width: 52%;
+    height: 58%;
+    right: 0;
+    top: -15px;
+    z-index: 1;
+}
+
+.atmosphere-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+}
+
+.atmosphere-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.atmosphere-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 /1;
+}
+
+.atmosphere-card > .atmosphere-image {
+    position: absolute;
+    inset: 0
+}
+
+.atmosphere-info {
+    position: absolute;
+    width: 87.25%;
+    height: 180px;
+
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    background-color: white;
+    color: #212529;
+    text-align: center;
+    z-index: 2;
+}
+
+.atmosphere-card::before {
+    content: "";
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    border-left: 29px solid transparent;
+    border-right: 29px solid transparent;
+    border-top: 47px solid white;
+    
+    z-index: 3;
+}
+
+.sales-block {
+    display: flex;
+    align-items: center;
+
+    min-height: 489px;
+
+    background-image: url("../img/main/sale_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sales-info {
+    width: 316px;
+    height: 165px;
+    
+    padding: 15px;
+    margin-inline: auto;
+    background-color: white;
+    text-align: center;
+    
+    transform: translateY(-15px);
+    z-index: 2;
+}
+
+.sales-info h2 {
+    margin-top: 35px;
+}
+
+.sales-info p {
+    margin-top: 0px;
 }
