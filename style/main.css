@@ -61,7 +61,7 @@ header a {
 
 .hero-title {
     font-family: "Lemon Tuesday", cursive;
-    font-size: 90px;
+    font-size: 100px;
 }
 
 .scroll-triangle {
@@ -210,4 +210,81 @@ header a {
 
 .sales-info p {
     margin-top: 0px;
+}
+
+.advantages-section {
+    padding-block: clamp(3rem, 6vw, 6em);
+}
+
+.advantage-icon {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    height: 75px;
+
+}
+
+.event-section {
+    padding: 150px 0;
+}
+
+.event-bg {
+    display: flex;
+    align-items: center;
+
+    min-height: 442px;
+    width: 471px;
+
+    background-image: url(../img/main/menu_BgBlock.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.event-info {
+    background-color: #24292D;
+    
+    padding: 50px;
+
+    z-index: 2;
+}
+
+.event-text-block {
+    padding: 0px 0px 0px 100px;
+}
+
+.event-link {
+    display: block;
+    text-decoration: none;
+}
+
+.event-link .event-bg {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-link:hover .event-bg {
+    transform: translate(-6px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.event-link:focus-visible .event-bg {
+    outline: 3px solid #a33b68;
+    outline-offset: 4px; 
+}
+
+.footer-bg {
+    background-color: #24292D;
+    
+    min-height: 100%;
+}
+
+.footer-info {
+    padding: 100px 0px 0px 0px;
+}
+
+.footer-divider {
+    width: 90%;
+    margin-inline: auto;
 }
