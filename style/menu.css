@@ -1,3 +1,10 @@
+@media (min-width: 992px) {
+    .section-swap nav {
+        overflow-x: visible;
+    }
+}
+
+
 header {
     position: relative;
     top: 0;
@@ -31,6 +38,13 @@ header {
 .section-swap a:hover {
     color: #8C1943;
     background-color: rgba(140, 25, 67, 0.08);
+}
+
+.section-swap nav {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
 }
 
 .dishes-card {

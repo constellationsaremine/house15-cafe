@@ -15,6 +15,7 @@
 
 header {
     position: fixed;
+    box-sizing: border-box;
     background-color: rgba(0, 0, 0, 0.25);
     z-index: 1000;
     top: 0;
@@ -26,13 +27,17 @@ header a {
     color: white;
 }
 
+header nav {
+    min-width: 0;
+}
+
 .hero-content {
     padding-top: 10rem;
 }
 
 .hero-title {
     font-family: "Lemon Tuesday", cursive;
-    font-size: 100px;
+    font-size: clamp(2.5rem, 7vw, 100px);
 }
 
 .scroll-triangle {
@@ -47,16 +52,16 @@ header a {
 .scroll-triangle::after {
     content: "";
     position: absolute;
-    
+
     top: 43px;
     left: -6px;
-    
+
     width: 12px;
     height: 12px;
-    
+
     border-right: 2px solid #333333;
     border-bottom: 2px solid #333333;
-    
+
     transform: rotate(45deg);
     transition: transform 0.3s ease;
 }
@@ -112,7 +117,7 @@ header a {
     aspect-ratio: 1 /1;
 }
 
-.atmosphere-card > .atmosphere-image {
+.atmosphere-card>.atmosphere-image {
     position: absolute;
     inset: 0
 }
@@ -142,11 +147,11 @@ header a {
     top: -12px;
     left: 50%;
     transform: translateX(-50%);
-    
+
     border-left: 29px solid transparent;
     border-right: 29px solid transparent;
     border-top: 47px solid white;
-    
+
     z-index: 3;
 }
 
@@ -165,12 +170,12 @@ header a {
 .sales-info {
     width: 316px;
     height: 165px;
-    
+
     padding: 15px;
     margin-inline: auto;
     background-color: white;
     text-align: center;
-    
+
     transform: translateY(-15px);
     z-index: 2;
 }
@@ -218,7 +223,7 @@ header a {
 
 .event-info {
     background-color: #24292D;
-    
+
     padding: 50px;
 
     z-index: 2;
@@ -246,5 +251,5 @@ header a {
 
 .event-link:focus-visible .event-bg {
     outline: 3px solid #a33b68;
-    outline-offset: 4px; 
+    outline-offset: 4px;
 }
