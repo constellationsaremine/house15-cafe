@@ -15,27 +15,71 @@
 
 <body>
     <!-- Шапка сайта -->
-    <!-- Содеражние: Логотип, акции, меню, оплата и доставка, 
-          о нас, контакты, поиск (за иконкой лупы), корзина -->
-    <header class="d-flex flex-row align-items-center justify-content-between">
+    <header class="d-flex flex-row align-items-center justify-content-between site-header">
+
         <a href="#">
-            <img class="logo" src="img/common/logo.png" alt="Логотип">
+            <img class="logo site-logo" src="img/common/logo.png" alt="Логотип">
         </a>
-        <nav class="d-flex align-items-center gap-5 pe-5">
+
+        <!-- Навигация для компьютера -->
+        <nav class="desktop-nav d-none d-xl-flex align-items-center gap-3">
+
             <a href="#sales">Акции</a>
             <a href="menu.html">Меню</a>
             <a href="auth.html">Оплата и доставка</a>
-            <a href="#about">о нас</a>
+            <a href="#about">О нас</a>
             <a href="#contacts">Контакты</a>
+
             <a href="">
                 <img class="search-logo" src="img/common/search.svg" alt="Поиск">
             </a>
+
             <a href="">
                 <img class="cart-logo" src="img/common/cart.svg" alt="Корзина">
             </a>
 
         </nav>
+
+        <!-- Кнопка мобильного меню -->
+        <button class="mobile-menu-toggle mobile-menu-toggle d-xl-none" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#siteMobileMenu" aria-controls="siteMobileMenu" aria-label="Открыть меню">
+            <span></span>
+        </button>
+
     </header>
+
+    <!-- Мобильная навигация -->
+    <div class="offcanvas offcanvas-end mobile-menu" tabindex="-1" id="siteMobileMenu"
+        aria-labelledby="siteMobileMenuLabel">
+
+        <div class="offcanvas-header">
+
+            <a href="#">
+                <img class="logo site-logo" src="img/common/logo.png" alt="Логотип">
+            </a>
+
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Закрыть">
+            </button>
+
+        </div>
+
+        <div class="offcanvas-body">
+
+            <nav class="mobile-menu-links d-flex flex-column align-items-center gap-4">
+
+                <a href="#sales">Акции</a>
+                <a href="menu.html">Меню</a>
+                <a href="auth.html">Оплата и доставка</a>
+                <a href="#about">О нас</a>
+                <a href="#contacts">Контакты</a>
+
+                <a href="">Поиск</a>
+                <a href="">Корзина</a>
+
+            </nav>
+
+        </div>
+    </div>
 
     <main>
         <!-- Hero -->
@@ -358,6 +402,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
+    <script src="js/mobile-menu.js"></script>
 </body>
 
 </html>

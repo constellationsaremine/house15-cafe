@@ -4,12 +4,21 @@
     }
 }
 
-
 header {
     position: relative;
     top: 0;
     left: 0;
     width: 100%;
+}
+
+.menu-header .mobile-menu-toggle {
+    border-color: rgba(36, 41, 45, 0.6);
+}
+
+.menu-header .mobile-menu-toggle span,
+.menu-header .mobile-menu-toggle span::before,
+.menu-header .mobile-menu-toggle span::after {
+    background-color: #24292D;
 }
 
 .search-logo, .cart-logo {

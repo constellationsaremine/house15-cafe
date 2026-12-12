@@ -12,30 +12,76 @@
 </head>
 
 <body>
-    <!-- Такой же, как и на main.html -->
-    <header class="menu-header d-flex flex-row align-items-center justify-content-between">
-        <a href="#">
-            <img src="img/common/logo.png" alt="Логотип">
+    <header class="menu-header site-header d-flex flex-row align-items-center justify-content-between">
+
+        <a href="index.html">
+            <img class="site-logo" src="img/common/logo.png" alt="Логотип">
         </a>
-        <nav class="d-flex align-items-center gap-5 flex-nowrap overflow-x-auto pe-5">
+
+        <!-- Навигация для компьютера -->
+        <nav class="desktop-nav d-none d-xl-flex align-items-center gap-3">
+
             <a href="index.html#sales">Акции</a>
             <a href="menu.html">Меню</a>
             <a href="auth.html">Оплата и доставка</a>
-            <a href="index.html#about">о нас</a>
-            <a href="#contacts">Контакты</a>
+            <a href="index.html#about">О нас</a>
+            <a href="index.html#contacts">Контакты</a>
+
             <a href="">
                 <img class="search-logo" src="img/common/search.svg" alt="Поиск">
             </a>
+
             <a href="">
                 <img class="cart-logo" src="img/common/cart.svg" alt="Корзина">
             </a>
+
         </nav>
+
+        <!-- Кнопка мобильного меню -->
+        <button class="mobile-menu-toggle mobile-menu-toggle d-xl-none" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#siteMobileMenu" aria-controls="siteMobileMenu" aria-label="Открыть меню">
+            <span></span>
+        </button>
     </header>
+
+    <!-- Мобильная навигация -->
+    <div class="offcanvas offcanvas-end mobile-menu" tabindex="-1" id="siteMobileMenu"
+        aria-labelledby="siteMobileMenuLabel">
+
+        <div class="offcanvas-header">
+
+            <a href="index.html">
+                <img class="site-logo" src="img/common/logo.png" alt="Логотип">
+            </a>
+
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Закрыть">
+            </button>
+
+        </div>
+
+        <div class="offcanvas-body">
+
+            <nav class="mobile-menu-links d-flex flex-column align-items-center gap-4">
+
+                <a href="index.html#sales">Акции</a>
+                <a href="menu.html">Меню</a>
+                <a href="auth.html">Оплата и доставка</a>
+                <a href="index.html#about">О нас</a>
+                <a href="index.html#contacts">Контакты</a>
+
+                <a href="">Поиск</a>
+                <a href="">Корзина</a>
+
+            </nav>
+
+        </div>
+    </div>
 
     <main>
         <!-- Меню с ссылками на категорию позиций (по id на блоках) -->
         <section class="section-swap d-flex flex-row">
-            <nav class="d-flex align-items-center gap-3 flex-nowrap overflow-x-auto ps-1 justify-content-lg-center flex-lg-wrap">
+            <nav
+                class="d-flex align-items-center gap-3 flex-nowrap overflow-x-auto ps-1 justify-content-lg-center flex-lg-wrap">
                 <a href="#dishes-hot">
                     Горячие блюда
                 </a>
@@ -287,6 +333,7 @@
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
     <script src="js/dishes_generator.js"></script>
+    <script src="js/mobile-menu.js"></script>
 </body>
 
 </html>
