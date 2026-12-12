@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.logo {
+    filter: brightness(0) invert(1);
+}
+
+.purple-text {
+    color: #8C1943;
+}
+
+.purple-text-font {
+    font-family: "Lemon Tuesday", cursive;
+}
+
+.footer-bg {
+    background-color: #24292D;
+    
+    min-height: 100%;
+}
+
+.footer-info {
+    padding: 100px 0px 0px 0px;
+}
+
+.footer-divider {
+    width: 90%;
+    margin-inline: auto;
+}

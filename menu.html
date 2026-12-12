@@ -7,92 +7,286 @@
     <title>Меню</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style/common.css">
     <link rel="stylesheet" href="style/menu.css">
 </head>
 
 <body>
     <!-- Такой же, как и на main.html -->
-    <header>
-        ...
+    <header class="menu-header d-flex flex-row align-items-center justify-content-between">
+        <a href="#">
+            <img src="img/common/logo.png" alt="Логотип">
+        </a>
+        <nav class="d-flex align-items-center gap-5 flex-nowrap overflow-x-auto pe-5">
+            <a href="index.html#sales">Акции</a>
+            <a href="menu.html">Меню</a>
+            <a href="auth.html">Оплата и доставка</a>
+            <a href="index.html#about">о нас</a>
+            <a href="#contacts">Контакты</a>
+            <a href="">
+                <img class="search-logo" src="img/common/search.svg" alt="Поиск">
+            </a>
+            <a href="">
+                <img class="cart-logo" src="img/common/cart.svg" alt="Корзина">
+            </a>
+        </nav>
     </header>
 
     <main>
         <!-- Меню с ссылками на категорию позиций (по id на блоках) -->
-        <section>
-            <div>
-                <div class="container">
-                    <img src="" alt="">
-                    <p>Шампиньоны</p>
-                    <p>450 руб.</p>
+        <section class="section-swap d-flex flex-row">
+            <nav class="d-flex align-items-center gap-3 flex-nowrap overflow-x-auto ps-5">
+                <a href="#dishes-hot">
+                    Горячие блюда
+                </a>
+                <a href="#dishes-side">
+                    Гарниры
+                </a>
+                <a href="#dishes-hot-snacks">
+                    Горячие закуски
+                </a>
+                <a href="#dishes-snacks">
+                    Холодные закуски
+                </a>
+                <a href="#dishes-salad">
+                    Салаты
+                </a>
+                <a href="#dishes-khinkali">
+                    Хинкали
+                </a>
+                <a href="#dishes-soups">
+                    Супы
+                </a>
+                <a href="#dishes-pizza">
+                    Пицца
+                </a>
+                <a href="#dishes-kids-menu">
+                    Детское меню
+                </a>
+                <a href="#dishes-desserts">
+                    Десерты
+                </a>
+            </nav>
+        </section>
+
+        <!-- Горячие блюда -->
+        <section id="dishes-hot" class="py-5">
+            <div class="container">
+                <h3>
+                    Горячие блюда
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="hot-products">
+
                 </div>
             </div>
         </section>
 
-        <!-- Горячие блюда -->
-        <section>
-            ...
-        </section>
-
         <!-- Гарниры -->
-        <section>
-            ...
+        <section id="dishes-side" class="py-5">
+            <div class="container">
+                <h3>
+                    Гарниры
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="side-products">
+
+                </div>
+            </div>
         </section>
 
         <!-- Горячие закуски -->
-        <section>
-            ...
+        <section id="dishes-hot-snacks" class="py-5">
+            <div class="container">
+                <h3>
+                    Горячие закуски
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="hot-snack-products">
+
+                </div>
+            </div>
         </section>
 
         <!-- Холодные закуски -->
-        <section>
-            ...
+        <section id="dishes-snacks" class="py-5">
+            <div class="container">
+                <h3>
+                    Холодные закуски
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="snack-products">
+
+                </div>
+            </div>
         </section>
 
         <!-- Салаты -->
-        <section>
-            ...
+        <section id="dishes-salad" class="py-5">
+            <div class="container">
+                <h3>
+                    Салаты
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="salad-products">
+
+                </div>
+            </div>
         </section>
 
         <!-- Хинкали -->
-        <section>
-            ...
+        <section id="dishes-khinkali" class="py-5">
+            <div class="container">
+                <h3>
+                    Хинкали
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="khinkali-products">
+
+                </div>
+            </div>
         </section>
 
         <!-- Супы -->
-        <section>
-            ...
+        <section id="dishes-soups" class="py-5">
+            <div class="container">
+                <h3>
+                    Супы
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="soup-products">
+
+                </div>
+            </div>
         </section>
 
         <!-- Пицца -->
-        <section>
-            ...
+        <section id="dishes-pizza" class="py-5">
+            <div class="container">
+                <h3>
+                    Пицца
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="pizza-products">
+
+                </div>
+            </div>
         </section>
 
         <!-- Детское меню -->
-        <section>
-            ...
+        <section id="dishes-kids-menu" class="py-5">
+            <div class="container">
+                <h3>
+                    Детское меню
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="kids-products">
+
+                </div>
+            </div>
         </section>
 
         <!-- Десерты -->
-        <section>
-            ...
+        <section id="dishes-desserts" class="py-5">
+            <div class="container">
+                <h3>
+                    Десерты
+                </h3>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4" id="dessert-products">
+
+                </div>
+            </div>
         </section>
     </main>
 
+    <!-- <template> для карточек -->
+
+    <template id="dish-template">
+        <div class="col">
+            <article class="card dishes-card h-100 shadow-sm border-1 rounded-1 overflow-hidden">
+
+                <img src="img/menu/pilaf.png" class="card-img-top img-fluid object-fit-cover" data-field="image" alt="">
+
+                <div class="card-body d-flex flex-column">
+
+                    <div class="d-flex justify-content-between align-items-baseline gap-2 mb-2">
+                        <h5 class="card-title mb-0" data-field="name">
+                        </h5>
+                        <span class="fw-bold text-nowrap" data-field="price">
+                        </span>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center pt-2">
+                        <button class="btn btn-dark btn-sm rounded-3 px-3">
+                            В корзину
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </template>
+
     <!-- Такой же как и на main.html -->
-    <footer>
-        ...
+    <footer id="contacts" class="footer-bg">
+        <div style="position:relative;overflow:hidden;">
+            <a href="https://yandex.ru/maps/org/dom_15/224495558050/?utm_medium=mapframe&utm_source=maps"
+                style="color:#eee;font-size:12px;position:absolute;top:0px;">
+                Дом 15
+            </a>
+            <a href="https://yandex.ru/maps/213/moscow/category/cafe/184106390/?utm_medium=mapframe&utm_source=maps"
+                style="color:#eee;font-size:12px;position:absolute;top:14px;">
+                Кафе в Москве
+            </a>
+            <a href="https://yandex.ru/maps/213/moscow/category/banquet_hall/184108315/?utm_medium=mapframe&utm_source=maps"
+                style="color:#eee;font-size:12px;position:absolute;top:28px;">
+                Банкетный зал в Москве
+            </a>
+            <iframe
+                src="https://yandex.ru/map-widget/v1/?ll=37.424258%2C55.658109&mode=search&oid=224495558050&ol=biz&z=15.44"
+                width="100%" height="460px" frameborder="1" allowfullscreen="true" style="position:relative;">
+            </iframe>
+        </div>
+        <div class="container">
+            <div class="footer-info">
+                <div class="d-flex flex-column text-center align-items-center justify-content-between">
+                    <a href="#" class="col-12 col-md-12 pb-5">
+                        <img class="logo" src="img/common/logo.png" alt="Логотип">
+                    </a>
+
+                    <a href="tel:+89687511515" class="text-white col-12 col-md-12 py-3 fs-3">
+                        8 (968) 751-15-15
+                    </a>
+                    <a href="mailto:info@cafedom15.ru" class="d-block text-white col-12 col-md-12 fs-4">
+                        info@cafedom15.ru
+                    </a>
+
+                    <a href="">
+                        <img src="img/common/instagram.svg" class="pt-4" alt="Иконка 'Instagram'">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <hr class="footer-divider border-light opacity-50 my-4">
+
+            <div class="d-flex flex-row text-center pb-5">
+                <p class="text-white col-12 col-md-6 my-0 fs-5">
+                    © ДОМ15КАФЕ, 2026
+                </p>
+
+                <p class="text-white col-12 col-md-6 my-0 fs-5">
+                    Политика конфиденциальности
+                </p>
+            </div>
+        </div>
     </footer>
 
-    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
-        integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"
-        integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
-        crossorigin="anonymous"></script>
+    <script src="js/dishes_generator.js"></script>
 </body>
 
 </html>

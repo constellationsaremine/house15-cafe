@@ -1,0 +1,47 @@
+header {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.search-logo, .cart-logo {
+    filter: invert(1);
+}
+
+.section-swap {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+
+    background-color: #fff;
+    padding: 15px 0;
+
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.section-swap a {
+    flex-shrink: 0;
+    padding: 10px 15px;
+    border-radius: 20px;
+    
+    transition: color 0.2s ease;
+}
+
+.section-swap a:hover {
+    color: #8C1943;
+    background-color: rgba(140, 25, 67, 0.08);
+}
+
+.dishes-card {
+
+    width: 100%;
+    max-width: 301px;
+    height: 356px;
+}
+
+.dishes-card .card-img-top {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
