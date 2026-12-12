@@ -233,9 +233,11 @@ header a {
 .event-bg {
     display: flex;
     align-items: center;
-
+    margin-inline: auto;
+    
     min-height: 442px;
-    width: 471px;
+    width: 100%;
+    max-width: 471px;
 
     background-image: url(../img/main/menu_BgBlock.png);
     background-size: cover;
@@ -256,7 +258,9 @@ header a {
 }
 
 .event-link {
-    display: block;
+    display: flex;
+    justify-content: center;
+
     text-decoration: none;
 }
 
