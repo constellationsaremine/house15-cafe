@@ -143,56 +143,56 @@ const dishes = [
 
 
     {
-        id: "khinkali",
+        id: "khinkali-meat-cilantro",
         name: "Хинкали с мясом и кинзой",
         price: 380,
         image: "img/menu/khinkali.jpg",
         category: "khinkali-products"
     },
     {
-        id: "khinkali",
+        id: "khinkali-chicken",
         name: "Хинкали с курицей",
         price: 380,
         image: "img/menu/khinkali.jpg",
         category: "khinkali-products"
     },
     {
-        id: "khinkali",
+        id: "khinkali-chicken-cheese",
         name: "Хинкали с курицей и сыром",
         price: 380,
         image: "img/menu/khinkali.jpg",
         category: "khinkali-products"
     },
     {
-        id: "khinkali",
+        id: "khinkali-cheese",
         name: "Хинкали с сыром",
         price: 380,
         image: "img/menu/khinkali.jpg",
         category: "khinkali-products"
     },
     {
-        id: "khinkali",
+        id: "khinkali-potato-mushroom",
         name: "Хинкали с картофелем и грибами",
         price: 380,
         image: "img/menu/khinkali.jpg",
         category: "khinkali-products"
     },
     {
-        id: "khinkali",
+        id: "khinkali-meat",
         name: "Хинкали с мясом без кинзы",
         price: 380,
         image: "img/menu/khinkali.jpg",
         category: "khinkali-products"
     },
     {
-        id: "khinkali",
+        id: "khinkali-lamb",
         name: "Хинкали с бараниной",
         price: 380,
         image: "img/menu/khinkali.jpg",
         category: "khinkali-products"
     },
     {
-        id: "khinkali",
+        id: "khinkali-tom-yam",
         name: "Хинкали с соусом Том-Ям",
         price: 380,
         image: "img/menu/khinkali.jpg",
@@ -238,6 +238,7 @@ const dishes = [
         category: "pizza-products"
     },
 
+
     {
         id: "chicken_nuggets_fries",
         name: "Куриные наггетсы с картофелем фри",
@@ -266,14 +267,14 @@ const dishes = [
         name: "Медовая пахлава с грецким орехом или чизкейк с ягодами",
         price: 650,
         image: "img/menu/baklava.jpg",
-        category: "desserts-products"
+        category: "dessert-products"
     },
     {
         id: "baklava",
         name: "Медовая пахлава с грецким орехом или чизкейк с ягодами",
         price: 650,
         image: "img/menu/baklava.jpg",
-        category: "desserts-products"
+        category: "dessert-products"
     }
 ]
 
@@ -287,6 +288,13 @@ dishes.forEach(dish => {
 
     card.querySelector('[data-field="name"]').textContent = dish.name;
     card.querySelector('[data-field="price"]').textContent = `${dish.price} ₽`
+
+    const addButton = card.querySelector("[data-cart-add]");
+
+    addButton.dataset.productId = dish.id;
+    addButton.dataset.productName = dish.name;
+    addButton.dataset.productPrice = dish.price;
+    addButton.dataset.productImage = dish.image;
 
     const container = document.getElementById(dish.category);
     if (container) {

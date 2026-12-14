@@ -68,3 +68,50 @@ header {
     aspect-ratio: 3 / 2;
     object-fit: cover;
 }
+
+.floating-cart {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 1040;
+
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+    background-color: #8C1943;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.floating-cart img {
+    width: 27px;
+    height: 27px;
+    filter: brightness(0) invert(1);
+}
+
+.floating-cart:hover {
+    transform: translateY(-4px);
+}
+
+.floating-cart .cart-count {
+    top: -5px;
+    right: -5px;
+}
+
+@media (max-width: 576px) {
+    .floating-cart {
+        right: 16px;
+        bottom: 16px;
+        width: 52px;
+        height: 52px;
+    }
+}

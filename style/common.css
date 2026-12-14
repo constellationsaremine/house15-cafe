@@ -29,7 +29,7 @@ a {
 
 .footer-bg {
     background-color: #24292D;
-    
+
     min-height: 100%;
 }
 
@@ -137,4 +137,74 @@ a {
 
 .mobile-menu .btn-close {
     opacity: 1;
+}
+
+/* Кнопки открытия корзины */
+
+.cart-trigger,
+.mobile-menu-cart {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 0;
+    margin: 0;
+
+    border: none;
+    outline: none;
+    box-shadow: none;
+
+    background: transparent;
+    color: inherit;
+
+    cursor: pointer;
+}
+
+.cart-trigger img,
+.mobile-menu-cart img {
+    display: block;
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+/* Счётчик товаров */
+
+.cart-count {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 19px;
+    height: 19px;
+    padding: 0 5px;
+
+    border-radius: 50%;
+    background-color: #8C1943;
+    color: white;
+
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.cart-count[hidden] {
+    display: none;
+}
+
+/* Изображения товаров в корзине */
+
+.cart-item-image {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
 }
