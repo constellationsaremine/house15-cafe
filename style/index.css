@@ -253,3 +253,8 @@ header nav {
     outline: 3px solid #a33b68;
     outline-offset: 4px;
 }
+
+.site-header .search-logo,
+.site-header .cart-logo {
+    filter: brightness(0) invert(1);
+}
