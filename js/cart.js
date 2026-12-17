@@ -1,4 +1,3 @@
-
 const CART_KEY = "house15-cart";
 
 // Загружаем корзину из sessionStorage

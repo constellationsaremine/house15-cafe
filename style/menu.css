@@ -64,6 +64,26 @@ header {
     height: 356px;
 }
 
+
+.dishes-card .card-body {
+    min-width: 0;
+}
+
+.dishes-card .card-title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+
+    overflow: hidden;
+    overflow-wrap: anywhere;
+}
+
+.dish-price {
+    display: block;
+    margin-bottom: 10px;
+}
+
+
 .dishes-card .card-img-top {
     width: 100%;
     aspect-ratio: 3 / 2;

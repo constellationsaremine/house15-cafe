@@ -30,9 +30,9 @@
             <a href="#about">О нас</a>
             <a href="#contacts">Контакты</a>
 
-            <a href="">
+            <button type="button">
                 <img class="search-logo logo" src="img/common/search.svg" alt="Поиск">
-            </a>
+            </button>
 
             <button type="button" class="cart-trigger" data-cart-open aria-label="Открыть корзину">
                 <img class="cart-logo logo" src="img/common/cart.svg" alt="">
@@ -41,7 +41,7 @@
         </nav>
 
         <!-- Кнопка мобильного меню -->
-        <button class="mobile-menu-toggle mobile-menu-toggle d-xl-none" type="button" data-bs-toggle="offcanvas"
+        <button class="mobile-menu-toggle d-xl-none" type="button" data-bs-toggle="offcanvas"
             data-bs-target="#siteMobileMenu" aria-controls="siteMobileMenu" aria-label="Открыть меню">
             <span></span>
         </button>
@@ -50,7 +50,7 @@
 
     <!-- Мобильная навигация -->
     <div class="offcanvas offcanvas-end mobile-menu" tabindex="-1" id="siteMobileMenu"
-        aria-labelledby="siteMobileMenuLabel">
+        aria-labelledby="siteMobileMenuLabel" role="dialog">
 
         <div class="offcanvas-header">
 
@@ -73,7 +73,7 @@
                 <a href="#about">О нас</a>
                 <a href="#contacts">Контакты</a>
 
-                <a href="">Поиск</a>
+                <button type="button" class="btn bg-transparent text-white text-decoration-none">Поиск</a>
                 <button type="button" class="mobile-menu-cart" data-cart-open>
                     <img src="img/common/cart.svg" alt="">
                     Корзина
@@ -89,6 +89,9 @@
         aria-labelledby="cartOffcanvasLabel">
 
         <div class="offcanvas-header">
+            <h2 class="visually-hidden" id="siteMobileMenuLabel">
+                Навигационное меню
+            </h2>
             <h5 class="offcanvas-title" id="cartOffcanvasLabel">
                 Корзина
             </h5>
@@ -398,7 +401,7 @@
             </a>
             <iframe
                 src="https://yandex.ru/map-widget/v1/?ll=37.424258%2C55.658109&mode=search&oid=224495558050&ol=biz&z=15.44"
-                width="100%" height="460px" frameborder="1" allowfullscreen="true" style="position:relative;">
+                class="footer-map" width="600" height="460" allowfullscreen>
             </iframe>
         </div>
         <div class="container">
