@@ -49,6 +49,10 @@
     <div class="offcanvas offcanvas-end mobile-menu" tabindex="-1" id="siteMobileMenu"
         aria-labelledby="siteMobileMenuLabel" role="dialog">
 
+        <h2 class="visually-hidden" id="siteMobileMenuLabel">
+            Навигационное меню
+        </h2>
+
         <div class="offcanvas-header">
 
             <a href="index.html">
@@ -71,11 +75,11 @@
                 <a href="index.html#contacts">Контакты</a>
 
                 <button type="button" class="btn bg-transparent text-white">Поиск</button>
-                    <button type="button" class="mobile-menu-cart" data-cart-open>
-                        <img src="img/common/cart.svg" alt="">
-                        Корзина
-                        <span class="cart-count" data-cart-count hidden>0</span>
-                    </button>
+                <button type="button" class="mobile-menu-cart" data-cart-open>
+                    <img src="img/common/cart.svg" alt="">
+                    Корзина
+                    <span class="cart-count" data-cart-count hidden>0</span>
+                </button>
 
             </nav>
         </div>
@@ -85,9 +89,7 @@
     <div class="offcanvas offcanvas-end cart-offcanvas" tabindex="-1" id="cartOffcanvas"
         aria-labelledby="cartOffcanvasLabel">
 
-        <h2 class="visually-hidden" id="siteMobileMenuLabel">
-            Навигационное меню
-        </h2>
+
         <div class="offcanvas-header">
             <h5 class="offcanvas-title" id="cartOffcanvasLabel">
                 Корзина
